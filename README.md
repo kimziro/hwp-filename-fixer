@@ -1,108 +1,105 @@
 <div align="center">
-  <img src="Assets/AppIcon/HWPFilenameFixer_1024.png" width="160" alt="HWP Filename Fixer icon">
+  <img src="Assets/AppIcon/HWPFilenameFixer_1024.png" width="160" alt="HWP Filename Fixer 아이콘">
   <h1>HWP Filename Fixer</h1>
-  <p>A native macOS menu bar utility that repairs broken Korean HWP/HWPX filenames.</p>
+  <p>깨진 한글 HWP/HWPX 파일명을 복구하는 macOS 메뉴 막대 앱</p>
   <p>
-    <a href="README.ko.md">한국어</a>
-    ·
-    <a href="https://github.com/kimziro/hwp-filename-fixer/releases/latest">Download</a>
+    <a href="https://github.com/kimziro/hwp-filename-fixer/releases/latest">최신 버전 다운로드</a>
   </p>
 </div>
 
-## What It Fixes
+## 어떤 문제를 해결하나요?
 
-Files transferred between operating systems, cloud drives, and archive tools
-can sometimes arrive with decomposed Korean characters.
+운영체제, 클라우드 저장소, 압축 프로그램 사이에서 파일을 옮기다 보면
+한글 파일명이 자음과 모음으로 분리되는 경우가 있습니다.
 
 ```text
 ㄱㅗㅏㅈㅔ.hwp  ->  과제.hwp
 ㅇㅗㅣㄴㅉㅗㄱ.hwpx  ->  왼쪽.hwpx
 ```
 
-HWP Filename Fixer watches folders you explicitly select and repairs the
-names of regular `.hwp` and `.hwpx` files. It does not modify document
-contents.
+HWP Filename Fixer는 사용자가 직접 선택한 폴더를 감시하고 `.hwp`,
+`.hwpx` 일반 파일의 이름을 복구합니다. 문서 내용은 수정하지 않습니다.
 
-## Features
+## 주요 기능
 
-- Watches multiple user-selected folders
-- Repairs decomposed and mixed Korean Jamo
-- Review-before-renaming mode by default
-- Optional automatic renaming
-- Undo for recent changes
-- Subfolder scanning
-- Menu bar operation and optional launch at login
-- File conflict detection
-- No analytics, advertisements, or network requests
+- 여러 폴더 동시 감시
+- 분리되거나 섞여 있는 한글 자모 복구
+- 기본값은 수정 전 확인
+- 선택 가능한 자동 수정
+- 최근 변경 되돌리기
+- 하위 폴더 검사
+- 메뉴 막대 상주 및 로그인 시 자동 실행
+- 같은 이름의 파일이 있을 때 충돌 방지
+- 통계 수집, 광고, 네트워크 통신 없음
 
-## Requirements
+## 지원 환경
 
-- macOS 26 or later
+- macOS 26 이상
 - Apple Silicon Mac
-- The app interface is currently available in Korean
+- 앱 화면은 한국어로 제공
 
-The current binary was tested on macOS 27.0 beta.
+현재 바이너리는 macOS 27.0 beta에서 테스트했습니다.
 
-## Installation
+## 설치 방법
 
-1. Download `HWP-Filename-Fixer-v2.0.0.zip` from
-   [Releases](https://github.com/kimziro/hwp-filename-fixer/releases).
-2. Extract the ZIP and move `HWP Filename Fixer.app` to `Applications`.
-3. Right-click the app and choose **Open**.
-4. Add a folder, then enable monitoring.
+1. [Releases](https://github.com/kimziro/hwp-filename-fixer/releases)에서
+   `HWP-Filename-Fixer-v2.0.0.zip`을 다운로드합니다.
+2. 압축을 풀고 `HWP Filename Fixer.app`을 `응용 프로그램` 폴더로 옮깁니다.
+3. 앱을 마우스 오른쪽 버튼으로 클릭하고 **열기**를 선택합니다.
+4. 감시할 폴더를 추가하고 자동 감시를 켭니다.
 
-This release is ad-hoc signed and is not notarized by Apple. If Gatekeeper
-still blocks the app after you try to open it:
+이 배포본은 ad-hoc 코드 서명되어 있으며 Apple 공증을 받지 않았습니다.
+앱 실행을 시도한 뒤에도 Gatekeeper가 차단한다면:
 
-1. Open **System Settings**.
-2. Go to **Privacy & Security** and scroll down to **Security**.
-3. Click **Open Anyway** next to the HWP Filename Fixer message.
-4. Confirm **Open** and enter your Mac login password if requested.
+1. **시스템 설정**을 엽니다.
+2. **개인정보 보호 및 보안**의 아래쪽 **보안** 항목으로 이동합니다.
+3. HWP Filename Fixer 차단 메시지 옆의 **그래도 열기**를 누릅니다.
+4. 다시 **열기**를 누르고 요청하면 Mac 로그인 암호를 입력합니다.
 
-Do not disable Gatekeeper or SIP globally. See
-[Apple's official instructions](https://support.apple.com/en-us/102445).
+Gatekeeper나 SIP를 시스템 전체에서 비활성화하지 마세요. 자세한 내용은
+[Apple 공식 안내](https://support.apple.com/ko-kr/guide/mac-help/mh40616/mac)를
+참고하세요.
 
-## Privacy
+## 개인정보 보호
 
-The app runs entirely on your Mac and contains no networking code. It can
-access only folders you select through the macOS folder picker.
+앱은 Mac 내부에서만 작동하며 네트워크 통신 코드가 없습니다. macOS 폴더
+선택 창에서 사용자가 직접 지정한 폴더에만 접근합니다.
 
-To support persistent folder access and undo history, it stores:
+폴더 접근 유지와 되돌리기 기능을 위해 다음 정보를 Mac 내부에 저장합니다.
 
-- Security-scoped folder bookmarks in app preferences
-- Recent original and renamed file paths in
-  `~/Library/Application Support/HWP Filename Fixer/history.json`
+- 앱 환경설정의 security-scoped 폴더 북마크
+- `~/Library/Application Support/HWP Filename Fixer/history.json`에 최근
+  원본 및 변경 파일 경로
 
-No filenames, paths, document contents, or account information are sent
-anywhere.
+파일명, 경로, 문서 내용, 계정 정보는 외부로 전송되지 않습니다.
 
-To remove all local settings and history:
+설정과 기록을 완전히 삭제하려면:
 
 ```bash
 rm -rf "$HOME/Library/Application Support/HWP Filename Fixer"
 defaults delete io.github.kimziro.HWPFilenameFixer
 ```
 
-## Build
+## 직접 빌드
 
-Building the UI app requires the full Xcode installation:
+UI 앱 빌드에는 전체 Xcode 설치가 필요합니다.
 
 ```bash
 ./scripts/run_tests.command
 ./scripts/build_app.command
 ```
 
-The app is written in a single Swift source file using SwiftUI, AppKit,
-Foundation, and ServiceManagement. No third-party dependencies are used.
+SwiftUI, AppKit, Foundation, ServiceManagement만 사용하며 외부 의존성은
+없습니다.
 
-## Verification
+## 파일 검증
 
-Each release includes `SHA256SUMS.txt`:
+각 릴리스의 `SHA256SUMS.txt`를 다음과 같이 확인할 수 있습니다.
 
 ```bash
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
-## License
+## 라이선스
 
 [MIT](LICENSE)
