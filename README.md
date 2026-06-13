@@ -37,9 +37,11 @@ contents.
 
 ## Requirements
 
-- macOS 14 or later
+- macOS 26 or later
 - Apple Silicon Mac
 - The app interface is currently available in Korean
+
+The current binary was tested on macOS 27.0 beta.
 
 ## Installation
 

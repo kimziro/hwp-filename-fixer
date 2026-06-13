@@ -36,9 +36,11 @@ HWP Filename Fixer는 사용자가 직접 선택한 폴더를 감시하고 `.hwp
 
 ## 지원 환경
 
-- macOS 14 이상
+- macOS 26 이상
 - Apple Silicon Mac
 - 앱 화면은 한국어로 제공됩니다
+
+현재 바이너리는 macOS 27.0 beta에서 테스트했습니다.
 
 ## 설치 방법
 

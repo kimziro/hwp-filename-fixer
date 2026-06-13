@@ -8,3 +8,4 @@
 - Adds undo history, conflict protection, and launch-at-login support.
 - Documents Gatekeeper, privacy, local data storage, and removal steps.
 - Separates test compilation from the SwiftUI presentation layer.
+- Supports Apple Silicon Macs running macOS 26 or later.
