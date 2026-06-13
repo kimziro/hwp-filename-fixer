@@ -1,11 +1,11 @@
-# Changelog
+# 변경 이력
 
 ## 2.0.0 - 2026-06-13
 
-- Publishes the native macOS menu bar app as an open-source release.
-- Supports multiple watched folders and optional subfolder scanning.
-- Adds review-first and automatic filename repair modes.
-- Adds undo history, conflict protection, and launch-at-login support.
-- Documents Gatekeeper, privacy, local data storage, and removal steps.
-- Separates test compilation from the SwiftUI presentation layer.
-- Supports Apple Silicon Macs running macOS 26 or later.
+- macOS 메뉴 막대 앱을 오픈 소스로 공개했습니다.
+- 여러 감시 폴더와 하위 폴더 검사를 지원합니다.
+- 수정 전 확인과 자동 파일명 복구 모드를 제공합니다.
+- 되돌리기 기록, 같은 이름 충돌 방지, 로그인 시 자동 실행을 추가했습니다.
+- Gatekeeper, 개인정보 보호, 로컬 저장 정보와 완전 삭제 방법을 문서화했습니다.
+- 핵심 로직 테스트와 SwiftUI 화면 컴파일 범위를 분리했습니다.
+- macOS 26 이상을 실행하는 Apple Silicon Mac을 지원합니다.
